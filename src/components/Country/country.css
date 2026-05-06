@@ -1,0 +1,24 @@
+.country{
+  border: 5px solid salmon;
+  border-radius: 15px;
+  margin: 10px;
+  padding: 10px;
+}
+
+.country img{
+    height: 145px;
+}
+
+.visited{
+    border: 5px solid rgb(83, 214, 140);
+}
+
+.btn{
+    margin: 10px;
+    padding: 15px 25px;
+    background-color: teal;
+    border-radius: 10px;
+    color: white;
+    font-size: medium;
+    border: none;
+}
